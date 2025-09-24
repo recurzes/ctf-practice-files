@@ -1,0 +1,15 @@
+Error: Connection failed at 2024-10-10 14:32:15
+Info: User jsmith logged in from 192.168.1.100
+Warning: Failed login attempt for admin from 10.0.0.5
+Error: Database connection timeout
+Info: File uploaded: secret_document.pdf (size: 2.5MB)
+Warning: Unusual traffic detected from 192.168.1.201
+Error: Permission denied for user guest
+Info: Backup completed successfully
+Warning: Disk usage at 95%
+Error: Service apache2 failed to start
+Success: Flag{basic_log_analysis_complete}
+Info: System maintenance scheduled for tonight
+Warning: Multiple failed SSH attempts detected
+Error: Out of memory error in process 1234
+Info: User mjones changed password

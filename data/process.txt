@@ -1,0 +1,11 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1 169564 13064 ?        Ss   Oct09   0:03 /sbin/init
+root           2  0.0  0.0      0     0 ?        S    Oct09   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        I<   Oct09   0:00 [rcu_gp]
+www-data    1234  0.2  1.5  50248 31456 ?        S    10:30   0:15 apache2 -DFOREGROUND
+mysql       2468  1.8  15.2 2967344 310592 ?     Ssl  Oct09  12:45 /usr/sbin/mysqld
+root        3691  0.0  0.1  21532  4096 ?        Ss   10:45   0:00 /usr/sbin/sshd
+user        4578  0.1  0.3  28945 15632 pts/0    Ss   11:00   0:02 -bash
+user        5123  0.0  0.1  39316  3456 pts/0    R+   11:30   0:00 ps aux
+root        6789  0.5  2.1 156789 43210 ?        Sl   09:15   2:30 /opt/malware/suspicious_process
+nginx       7890  0.1  0.8  45123 17890 ?        S    10:00   0:05 nginx: worker process

@@ -1,0 +1,11 @@
+id,username,email,role,created_date,last_login
+1,admin,admin@company.com,administrator,2024-01-15,2024-10-10
+2,jsmith,john.smith@company.com,user,2024-02-20,2024-10-09
+3,mjones,mary.jones@company.com,moderator,2024-03-10,2024-10-08
+4,bwilson,bob.wilson@company.com,user,2024-04-05,2024-10-07
+5,sgarcia,susan.garcia@company.com,user,2024-05-12,2024-10-06
+6,dlee,david.lee@company.com,administrator,2024-06-18,2024-10-10
+7,lbrown,lisa.brown@company.com,user,2024-07-22,2024-10-05
+8,rjohnson,robert.johnson@company.com,user,2024-08-30,2024-10-04
+9,kwilliams,karen.williams@company.com,moderator,2024-09-15,2024-10-03
+10,msmith,mike.smith@company.com,user,2024-10-01,2024-10-02
